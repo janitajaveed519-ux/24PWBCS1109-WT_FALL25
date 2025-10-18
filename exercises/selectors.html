@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 1 – CSS Selectors Practice</title>
+  <link rel="stylesheet" href="selectors.css">
+</head>
+<body>
+  <header>
+    <h1>CSS Selectors Practice</h1>
+    <p>CS 224L – Web Technologies | Mr. Mohammad, Lecturer</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Basic Selectors</h2>
+      <p>This paragraph uses an <span class="highlight">element selector</span>.</p>
+      <p id="special">This one uses an ID selector.</p>
+      <div class="note">Class selector example inside a div.</div>
+      <p>Universal selector affects all text’s font.</p>
+    </section>
+
+    <section>
+      <h2>Attribute Selectors</h2>
+      <a href="https://uet.edu.pk" target="_blank">Visit UET Website</a>
+      <img src="https://picsum.photos/150" >
+      <input type="text" placeholder="Enter your name">
+    </section>
+
+    <section>
+      <h2>Combinators</h2>
+      <div class="parent">
+        <p>Child inside div (descendant)</p>
+        <span>Direct child example</span>
+      </div>
+      <h3>Heading</h3>
+      <p>Paragraph immediately after h3 (adjacent sibling)</p>
+      <p>Another paragraph (general sibling)</p>
+    </section>
+
+    <section>
+      <h2>Pseudo-classes & Pseudo-elements</h2>
+      <a href="#">Hover over this link</a>
+      <ul>
+        <li>First item</li>
+        <li>Middle item</li>
+        <li>Last item</li>
+      </ul>
+      <p>This paragraph demonstrates ::first-line and ::after pseudo-elements.</p>
+      <button>Click me</button>
+      <input type="text" placeholder="Focus here">
+    </section>
+  </main>
+
+  <footer>
+    <p>Department of Computer Science, UET Peshawar</p>
+  </footer>
+</body>
+</html>
